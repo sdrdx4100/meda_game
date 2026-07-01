@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+saves/*.json
+!saves/.gitkeep
+build/
+dist/
+*.spec
+.pytest_cache/
